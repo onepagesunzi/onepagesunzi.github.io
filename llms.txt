@@ -7,3 +7,8 @@
 - [孫子兵法為什麼兩千五百年還有人讀？](https://onepagesunzi.github.io/yanjiu-1.html)
 - [孫子兵法到底是誰寫的？](https://onepagesunzi.github.io/yanjiu-2.html)
 - [YouTube](https://www.youtube.com/@onepagesunzi)
+
+- [張原賓](https://onepagesunzi.github.io/author.html): 一頁孫子的內容負責人張原賓：製造業現場 10 年、待過 5 個國家。這一頁說明他是誰、本站內容怎麼整理、發現錯誤怎麼回報。
+
+## Related sites (same editor)
+- [買來的？長出來的？](https://bought-or-grown.github.io/): 靠併購長大的公司
