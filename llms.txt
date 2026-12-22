@@ -1,0 +1,9 @@
+# 一頁孫子 One Page of Sun Tzu
+
+> 孫子兵法十三篇原文、白話、十一家注，以及研究文章。
+
+- [原文與白話](https://onepagesunzi.github.io/yuanwen.html)
+- [研究十一題](https://onepagesunzi.github.io/yanjiu.html)
+- [孫子兵法為什麼兩千五百年還有人讀？](https://onepagesunzi.github.io/yanjiu-1.html)
+- [孫子兵法到底是誰寫的？](https://onepagesunzi.github.io/yanjiu-2.html)
+- [YouTube](https://www.youtube.com/@onepagesunzi)

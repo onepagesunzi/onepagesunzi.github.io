@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://onepagesunzi.github.io/sitemap.xml

@@ -1,0 +1,27 @@
+@font-face{font-family:ke;src:url(ke.woff2) format("woff2");font-display:swap}
+:root{color-scheme:dark;--bg:#120d08;--p2:#241a10;--p3:#3a2b1b;--lit:#efe0b6;--ink:#1d140c;--tx:#f3e8cd;--mu:#c9b78f;--red:#c8372a;--gold:#ffd660}
+*{box-sizing:border-box;min-width:0;margin:0}[hidden]{display:none!important}
+html,body{height:100%;overflow:hidden}
+body{background:var(--bg);color:var(--tx);font:16px/1.5 Inter,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;height:100dvh}
+a{color:inherit;text-decoration:none}button,input,textarea{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0;padding:0}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.ke{font-family:ke,"Noto Serif TC",serif}
+.btn{min-height:42px;padding:4px 15px;border-radius:4px;background:var(--p3);font-weight:700;font-size:15px;display:inline-flex;align-items:center;justify-content:center;white-space:nowrap}.btn:hover{background:#524028}.btn.go{background:var(--lit);color:var(--ink)}.btn.go:hover{background:#fff4d2}.btn[disabled]{opacity:.35}
+canvas{display:block;width:100%;height:100%;touch-action:manipulation}
+#top{background:#0a0704;display:grid;grid-template-columns:1fr 2fr;gap:clamp(10px,2vw,36px);padding:clamp(6px,1.3vh,14px) clamp(10px,2vw,32px);align-items:start}
+.goal{display:flex;gap:12px;align-items:center}.goal svg{width:clamp(42px,8vh,70px);flex:none}.goal p{font-size:clamp(13px,1.15vw,17px);line-height:1.35;font-weight:700;flex:1}.goal nav{display:flex;flex-direction:column;gap:3px;font-size:14px;color:var(--gold);white-space:nowrap}
+#map{display:grid;gap:clamp(6px,1vw,16px);position:relative}
+.st>b{display:block;font:400 clamp(14px,1.35vw,21px)/1.2 ke,serif;color:var(--mu);border-bottom:2px solid var(--p3);padding-bottom:3px;margin-bottom:5px;white-space:nowrap}.st.on>b{color:var(--gold);border-color:var(--red)}
+.sub{display:flex;flex-wrap:wrap;gap:4px}
+.sub button{font-size:clamp(12px,1vw,15px);line-height:1.3;padding:3px clamp(5px,.6vw,10px);border-radius:3px;background:var(--p2);white-space:nowrap;position:relative;overflow:hidden}
+.sub button i{position:absolute;left:0;bottom:0;height:3px;background:var(--red)}
+.sub button.on{background:var(--lit);color:var(--ink);font-weight:800;box-shadow:0 0 20px #efe0b680}
+#foot{background:#0a0704;display:grid;grid-template-columns:auto repeat(3,minmax(0,1fr)) auto;gap:6px;padding:6px clamp(10px,2vw,32px);position:relative;z-index:30}
+#foot>button:not(.btn){font-size:14px;font-weight:700;background:var(--p2);border-radius:4px;white-space:nowrap}#foot>[aria-expanded=true]{background:var(--lit)!important;color:var(--ink)}
+#row{position:absolute;bottom:100%;left:0;right:0;background:var(--lit);color:var(--ink);padding:10px clamp(12px,2.4vw,40px);display:grid;font-size:clamp(13px,1.1vw,16px)}#row div{display:grid;grid-template-columns:minmax(96px,22%) 1fr;gap:12px;border-top:1px solid #0003;padding:5px 0}#row a{text-decoration:underline}
+.x{position:fixed;inset:0;z-index:60;background:#0a0704f2;display:grid;grid-template-rows:minmax(0,1fr) auto;gap:10px;padding:12px;justify-items:center}.x video{height:100%;max-width:100%;border-radius:6px;background:#000}.x div{display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:center}
+@media(orientation:portrait){#top{grid-template-columns:1fr;gap:7px}.goal svg{width:36px}.goal nav{flex-direction:row;gap:12px}#foot>button:not(.btn){font-size:12px}#foot .btn{padding:4px 11px}.sub button{padding:4px 5px}}
+@media(orientation:landscape) and (max-height:500px){body.w{display:grid!important;grid-template:minmax(0,1fr) auto/29% 1fr}#top{grid-row:1/3;grid-template:auto 1fr/1fr;align-content:start;padding:6px 8px}.goal svg{width:32px}.goal p{font-size:12px}.goal nav{font-size:12px}#map{display:flex;flex-direction:column;gap:5px}.st>b{font-size:13px;padding:0;margin-bottom:3px}.sub button{padding:1px 6px}.btn{min-height:32px;font-size:13px;padding:2px 10px}#foot{padding:4px 8px}#foot>button:not(.btn){font-size:12px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.x iframe{height:100%;aspect-ratio:9/16;max-width:100%;border:0;border-radius:6px;background:#000}
