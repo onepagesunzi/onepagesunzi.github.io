@@ -1,3 +1,4 @@
+@font-face{font-family:ke;src:url(ye.woff2) format("woff2");unicode-range:U+9801}
 @font-face{font-family:ke;src:url(ke.woff2) format("woff2");font-display:swap}
 :root{color-scheme:dark;--bg:#120d08;--p2:#241a10;--p3:#3a2b1b;--lit:#efe0b6;--ink:#1d140c;--tx:#f3e8cd;--mu:#c9b78f;--red:#c8372a;--gold:#ffd660}
 *{box-sizing:border-box;min-width:0;margin:0}[hidden]{display:none!important}
